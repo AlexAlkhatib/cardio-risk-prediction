@@ -1,4 +1,4 @@
-# ❤️ **Cardiovascular Risk Prediction — Classification, Feature Engineering & Modèle Optimisé**
+# ❤️ **Cardiovascular Risk Prediction**
 
 Ce projet a pour objectif de **prédire le risque cardiovasculaire** à partir de données cliniques, en construisant une chaîne complète et rigoureuse de machine learning supervisé : audit des données, nettoyage, **feature engineering**, comparaison de modèles, optimisation, choix du seuil de décision et sérialisation.
 
