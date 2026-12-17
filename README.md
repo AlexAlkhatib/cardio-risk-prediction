@@ -76,10 +76,19 @@ En dépistage, l'erreur critique est le **faux négatif** (un malade renvoyé ch
 
 ```
 cardio-risk-prediction/
- ├── cardio-risk-prediction.ipynb   # Notebook complet, exécuté (analyses + figures + interprétations)
- ├── dataset.csv                    # Jeu de données brut (303 patients)
- ├── model.pkl                      # Pipeline sérialisé (prétraitement + modèle), prêt à l'emploi
- └── README.md
+├── LICENSE
+├── README.md
+├── cardio-risk-prediction.ipynb
+├── cardio-risk-prediction.pdf
+├── data/
+│   └── dataset.csv
+├── model/
+│   └── model.pkl
+└── original/
+    ├── app.py
+    ├── cardio-risk-prediction.ipynb
+    └── requirements.txt
+
 ```
 
 **`model.pkl` contient le pipeline complet** (`prep` + `model`), c'est‑à‑dire l'imputation, le `StandardScaler`, l'encodeur one‑hot **et** le classifieur, avec les paramètres appris sur le train. Deux éléments accompagnent le modèle :
